@@ -9,3 +9,26 @@ Here you'll find my solutions to various machine learning and deep learning prob
 TensorTonic is a platform where you can implement core algorithms of Machine Learning from scratch.
 
 This repository contains my personal solutions to these problems, automatically synchronized from the platform.
+
+<!-- tensortonic:start -->
+# Yll's TensorTonic Solutions
+
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com).
+
+<p align="center">
+  <img src="https://www.tensortonic.com/api/badge/ybeerisha0.svg" alt="TensorTonic Verified Solutions" width="100%" />
+</p>
+
+| Problem | Description | Link |
+|---|---|---|
+| Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
+| Frame Energy in Decibels |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-energy |
+| Precision, Recall and F1 per Frame |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1 |
+| Loudness Threshold with a Hangover |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-hangover-detector |
+| Log-Mel Spectrogram |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-log-mel-spectrogram |
+| Build a Mel Filterbank |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-mel-filterbank |
+| From Frame Decisions to Speech Segments |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-speech-segments |
+| AlexNet Convolution Layer | Implement an AlexNet convolutional layer with learned filters, bias, stride, padding, and multi-channel outputs. | https://www.tensortonic.com/research/alexnet/alexnet-conv-layers |
+
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/ybeerisha0)
+<!-- tensortonic:end -->
