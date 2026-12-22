@@ -30,6 +30,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | From Frame Decisions to Speech Segments |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-speech-segments |
 | AlexNet Convolution Layer | Implement an AlexNet convolutional layer with learned filters, bias, stride, padding, and multi-channel outputs. | https://www.tensortonic.com/research/alexnet/alexnet-conv-layers |
 | Dropout Regularization | Implement inverted dropout for AlexNet with seeded masks and training-versus-inference behavior. | https://www.tensortonic.com/research/alexnet/alexnet-dropout |
+| Local Response Normalization | Implement AlexNet local response normalization across neighboring channels using the paper's scaling equation. | https://www.tensortonic.com/research/alexnet/alexnet-lrn |
 | ReLU Activation Function | Implement AlexNet's elementwise ReLU activation, preserving positive values while setting negative values to zero. | https://www.tensortonic.com/research/alexnet/alexnet-relu |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/ybeerisha0)
