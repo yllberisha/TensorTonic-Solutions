@@ -1,4 +1,5 @@
 # AlexNet model
+<img width="805" height="1092" alt="image" src="https://github.com/user-attachments/assets/a7fc3866-a07f-41ad-acbf-518b996e61e7" />
 
 `model.py` assembles the AlexNet components into a trainable PyTorch
 classifier. It includes the five convolutional layers, ReLU activations,
