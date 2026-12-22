@@ -28,6 +28,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Log-Mel Spectrogram |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-log-mel-spectrogram |
 | Build a Mel Filterbank |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-mel-filterbank |
 | From Frame Decisions to Speech Segments |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-speech-segments |
+| Data Augmentation | Implement AlexNet image augmentation operations for deterministic crops, horizontal flips, and intensity changes. | https://www.tensortonic.com/research/alexnet/alexnet-augmentation |
 | AlexNet Convolution Layer | Implement an AlexNet convolutional layer with learned filters, bias, stride, padding, and multi-channel outputs. | https://www.tensortonic.com/research/alexnet/alexnet-conv-layers |
 | Dropout Regularization | Implement inverted dropout for AlexNet with seeded masks and training-versus-inference behavior. | https://www.tensortonic.com/research/alexnet/alexnet-dropout |
 | Local Response Normalization | Implement AlexNet local response normalization across neighboring channels using the paper's scaling equation. | https://www.tensortonic.com/research/alexnet/alexnet-lrn |
